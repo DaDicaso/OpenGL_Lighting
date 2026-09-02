@@ -5,6 +5,8 @@ A 3D graphics application demonstrating OpenGL lighting techniques with an inter
 ## Overview
 
 This project is a C++ OpenGL application that renders a 3D cube with lighting effects. It features a custom shader system and an interactive first-person camera controlled via mouse and keyboard.
+Directional Light:
+<img width="1595" height="1014" alt="Screenshot From 2026-09-02 17-14-11" src="https://github.com/user-attachments/assets/0e8566bd-192f-461f-9181-8cdf3283c1ef" />
 
 ## Features
 
